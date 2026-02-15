@@ -118,7 +118,10 @@ dist
 .pnp.*
 
 # Agent — runtime data & secrets
+__pycache__/
+*.pyc
 agent/data/agent.db
+agent/agent/
 agent/data/agent.log
 credentials.json
 agent/.env
