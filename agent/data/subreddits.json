@@ -1,0 +1,17 @@
+[
+  {
+    "name": "LangChain",
+    "keywords": ["agent", "tool use", "chain", "rag", "retrieval"],
+    "rules_notes": "No self-promotion in top-level posts. Comments with genuine advice are OK."
+  },
+  {
+    "name": "LocalLLaMA",
+    "keywords": ["deploy", "inference", "production", "monitoring"],
+    "rules_notes": "Technical focus. No marketing language."
+  },
+  {
+    "name": "MachineLearning",
+    "keywords": ["mlops", "production", "monitoring", "evaluation", "safety"],
+    "rules_notes": "Strict moderation. Must be substantive and technical."
+  }
+]
